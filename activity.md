@@ -3,7 +3,7 @@
 > **Tracking Scope:** Academic Year 2026-2027
 > **Faculty / Department:** Faculty of Science -- Department of Biological Sciences
 > **Target:** 1st-Year International & Domestic BSc Students
-> **Last Updated:** 2026-12-16 06:49:25
+> **Last Updated:** 2026-12-16 21:57:54
 > **Auto-Update Status:** Active daily background tracker
 
 ---
@@ -52,17 +52,17 @@ Dynamic listings refreshed from the University of Calgary event portal (events.u
 | Date | Event Title | Location | Summary & Link |
 | :--- | :--- | :--- | :--- |
 | **December 16** | [Demo - Fast Volumetric Imaging with Leica Viventis SCAPE (Swept Confocally Aligned Planar Excitation)](https://events.ucalgary.ca/event/530007-demo-fast-volumetric-imaging-with-leica-viventis-scap) | HMRB 104 | Fast Volumetric Imaging with Leica Viventis SCAPE (Swept Confocally Aligned Planar Excitation) demo |
-| **December 16** | [Rheumatology Rounds (Hybrid)](https://events.ucalgary.ca/cumming/medicine/event/532364-rheumatology-rounds-hybrid) | Libin Theatre, HSC, Foothills Campus | “M&amp;M Rounds”   No Industry |
-| **December 16** | [Senya Wickramasinghe](https://events.ucalgary.ca/irn/event/521120-senya-wickramasinghe) | HSC 1405A | PhD Student   Department of&#160;Microbiology, Immunology &amp; Infectious Diseases |
-| **December 16** | [Fresh Routes Mobile Market](https://events.ucalgary.ca/live/events/504348-fresh-routes-mobile-market) | Health Sciences Centre Mall (Hippocrates Mall) (By stairs to library) | Fresh Routes is a mobile grocery store that brings healthy and affordable vegetables, fruit and eggs right to the Foothills campus.   Weekly on ... |
-| **December 16** | [Sleep &amp; Respiration Rounds (Hybrid)](https://events.ucalgary.ca/cumming/medicine/event/531936-sleep-respiration-rounds-hybrid) | W21C Multipurpose Room | “From Genesis to CPAP: Part II - Dr. John Remmers and the Airway Revolution”   Dr. Raj Atkar |
-| **December 16** | [Grandmother Tea Ceremony with Elder Kerrie Moore](https://events.ucalgary.ca/live/events/524574-grandmother-tea-ceremony-with-elder-kerrie-moore) | Kiipitakyoyis, Grandmother’s Lodge, Faculty of Social Work, MT 330 | Kiipitakyoyis, Grandmother’s Lodge, in partnership with Writing Symbols Lodge, invites female-identifying individuals to a traditional Cree Gran... |
-| **December 16** | [PASS: ENGG 225 Final Exam Review Session](https://events.ucalgary.ca/live/events/532393-pass-engg-225-final-exam-review-session) | ENE 243 | No registration is required!   In Peer-Assisted Study Sessions (PASS) you can join your classmates in free, regularly scheduled group study. Wit... |
-| **December 16** | [Unwind Your Mind Peer Support Meeting](https://events.ucalgary.ca/recovery-community/event/524169-unwind-your-mind-peer-support-meeting) | Unit 5, 3500 24 Ave NW, Calgary, AB | Join a supportive community of students and staff dedicated to exploring recovery through mindfulness and self-reflection. Grounded in Buddhist-... |
-| **December 16** | [SMART Recovery Peer Support Meeting](https://events.ucalgary.ca/recovery-community/event/524135-smart-recovery-peer-support-meeting) | Unit 5, 3500 24 Ave NW, Calgary, AB | This peer support meeting is an evidenced-informed recovery method grounded in Rational Emotive Behavioral Therapy (REBT) and Cognitive Behavior... |
 | **December 16** | [Neurodiversity Support Advising drop-in](https://events.ucalgary.ca/live/events/525620-neurodiversity-support-advising-drop-in) | MacEwan Student Centre 450 | One-to-one info &amp; supports with a Neurodiversity Support Advisor (NSA). Ask questions, access neuro-affirming care, get connected to helpful... |
 | **December 16** | [PASS: ECON 301 Final Exam Review Session](https://events.ucalgary.ca/live/events/532394-pass-econ-301-final-exam-review-session) | SA 129 | No registration is required!   In Peer-Assisted Study Sessions (PASS) you can join your classmates in free, regularly scheduled group study. Wit... |
 | **December 16** | [Christmas Gingerbread Cookie and Craft Making](https://events.ucalgary.ca/international-student-services/event/533344-christmas-gingerbread-cookie-and-craft-making) | International Student Services (MSC 275) | Looking to spend a cozy evening indoors with friends and family? Swing on by International Student Services for some Christmas craft making and ... |
+| **December 16** | [Drop-in with Chris: Community Connections](https://events.ucalgary.ca/recovery-community/event/532918-drop-in-with-chris-community-connections) | Schulich Wellness Room ENA06 | Join Chris in the Schulich Wellness Hub ENA06 for causal conversation and connection.      Stop by to chat, take part in a fun activity and lear... |
+| **December 16** | [Heart Health for Her: Empowering Women at Every Beat](https://events.ucalgary.ca/libin/event/530569-heart-health-for-her-empowering-women-at-every) | Memorial Park Library | Presented in partnership with the Libin Cardiovascular Institute – Women’s Cardiovascular Health Initiative.                       N... |
+| **December 16** | [Understanding Your Child’s Learning Profile: A Parent’s Guide to Psychoeducational Assessments](https://events.ucalgary.ca/live/events/533084-understanding-your-childs-learning-profile-a) | Online |  |
+| **December 17** | [Demo - Fast Volumetric Imaging with Leica Viventis SCAPE (Swept Confocally Aligned Planar Excitation)](https://events.ucalgary.ca/event/530007-demo-fast-volumetric-imaging-with-leica-viventis-scap) | HMRB 104 | Fast Volumetric Imaging with Leica Viventis SCAPE (Swept Confocally Aligned Planar Excitation) demo |
+| **December 17** | [Renal Rounds (Hybrid)](https://events.ucalgary.ca/cumming/medicine/event/531934-renal-rounds-hybrid) | Theatre One, Health Sciences Centre, Foothills Campus | “A Hidden Burden: IPV in CKD”   Dr. Sandi Dumanski |
+| **December 17** | [Towards Being a Good Relative](https://events.ucalgary.ca/live/events/501498-towards-being-a-good-relative) | Haskayne |  |
+| **December 17** | [Ask a Neurodivergent Student Drop-in](https://events.ucalgary.ca/live/events/525383-ask-a-neurodivergent-student-drop-in) | SSC TFDL 355D | Created by students for students, designed to offer personalized, non-judgmental support tailored to your learning needs. Offers practical tips,... |
+| **December 17** | [Ask a Neurodivergent Student Drop-in](https://events.ucalgary.ca/live/events/525383-ask-a-neurodivergent-student-drop-in) | SSC TFDL 355D | Created by students for students, designed to offer personalized, non-judgmental support tailored to your learning needs. Offers practical tips,... |
 
 ---
 
