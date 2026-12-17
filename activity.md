@@ -3,7 +3,7 @@
 > **Tracking Scope:** Academic Year 2026-2027
 > **Faculty / Department:** Faculty of Science -- Department of Biological Sciences
 > **Target:** 1st-Year International & Domestic BSc Students
-> **Last Updated:** 2026-12-16 21:57:54
+> **Last Updated:** 2026-12-17 18:44:06
 > **Auto-Update Status:** Active daily background tracker
 
 ---
@@ -51,18 +51,18 @@ Dynamic listings refreshed from the University of Calgary event portal (events.u
 
 | Date | Event Title | Location | Summary & Link |
 | :--- | :--- | :--- | :--- |
-| **December 16** | [Demo - Fast Volumetric Imaging with Leica Viventis SCAPE (Swept Confocally Aligned Planar Excitation)](https://events.ucalgary.ca/event/530007-demo-fast-volumetric-imaging-with-leica-viventis-scap) | HMRB 104 | Fast Volumetric Imaging with Leica Viventis SCAPE (Swept Confocally Aligned Planar Excitation) demo |
-| **December 16** | [Neurodiversity Support Advising drop-in](https://events.ucalgary.ca/live/events/525620-neurodiversity-support-advising-drop-in) | MacEwan Student Centre 450 | One-to-one info &amp; supports with a Neurodiversity Support Advisor (NSA). Ask questions, access neuro-affirming care, get connected to helpful... |
-| **December 16** | [PASS: ECON 301 Final Exam Review Session](https://events.ucalgary.ca/live/events/532394-pass-econ-301-final-exam-review-session) | SA 129 | No registration is required!   In Peer-Assisted Study Sessions (PASS) you can join your classmates in free, regularly scheduled group study. Wit... |
-| **December 16** | [Christmas Gingerbread Cookie and Craft Making](https://events.ucalgary.ca/international-student-services/event/533344-christmas-gingerbread-cookie-and-craft-making) | International Student Services (MSC 275) | Looking to spend a cozy evening indoors with friends and family? Swing on by International Student Services for some Christmas craft making and ... |
-| **December 16** | [Drop-in with Chris: Community Connections](https://events.ucalgary.ca/recovery-community/event/532918-drop-in-with-chris-community-connections) | Schulich Wellness Room ENA06 | Join Chris in the Schulich Wellness Hub ENA06 for causal conversation and connection.      Stop by to chat, take part in a fun activity and lear... |
-| **December 16** | [Heart Health for Her: Empowering Women at Every Beat](https://events.ucalgary.ca/libin/event/530569-heart-health-for-her-empowering-women-at-every) | Memorial Park Library | Presented in partnership with the Libin Cardiovascular Institute – Women’s Cardiovascular Health Initiative.                       N... |
-| **December 16** | [Understanding Your Child’s Learning Profile: A Parent’s Guide to Psychoeducational Assessments](https://events.ucalgary.ca/live/events/533084-understanding-your-childs-learning-profile-a) | Online |  |
 | **December 17** | [Demo - Fast Volumetric Imaging with Leica Viventis SCAPE (Swept Confocally Aligned Planar Excitation)](https://events.ucalgary.ca/event/530007-demo-fast-volumetric-imaging-with-leica-viventis-scap) | HMRB 104 | Fast Volumetric Imaging with Leica Viventis SCAPE (Swept Confocally Aligned Planar Excitation) demo |
-| **December 17** | [Renal Rounds (Hybrid)](https://events.ucalgary.ca/cumming/medicine/event/531934-renal-rounds-hybrid) | Theatre One, Health Sciences Centre, Foothills Campus | “A Hidden Burden: IPV in CKD”   Dr. Sandi Dumanski |
-| **December 17** | [Towards Being a Good Relative](https://events.ucalgary.ca/live/events/501498-towards-being-a-good-relative) | Haskayne |  |
 | **December 17** | [Ask a Neurodivergent Student Drop-in](https://events.ucalgary.ca/live/events/525383-ask-a-neurodivergent-student-drop-in) | SSC TFDL 355D | Created by students for students, designed to offer personalized, non-judgmental support tailored to your learning needs. Offers practical tips,... |
 | **December 17** | [Ask a Neurodivergent Student Drop-in](https://events.ucalgary.ca/live/events/525383-ask-a-neurodivergent-student-drop-in) | SSC TFDL 355D | Created by students for students, designed to offer personalized, non-judgmental support tailored to your learning needs. Offers practical tips,... |
+| **December 17** | [Hematology Rounds (Hybrid)](https://events.ucalgary.ca/cumming/medicine/event/531944-hematology-rounds-hybrid) | Rm. 214, Knowledge Exchange Centre, ACCC | “Resident Holiday Rounds”   Hematology Residents |
+| **December 17** | [Infectious Diseases Rounds](https://events.ucalgary.ca/cumming/medicine/event/534159-infectious-diseases-rounds) | Zoom Presentation | “Lower-Extremity Osteomyelitis: What We Know, What We Don’t, What’s Next”   Dr. Maison Leitch |
+| **December 17** | [Relationships Before Results: Ethical Indigenous Engagement and Partnerships in Health and Social Service Systems to Improve Health, Wellness and Equity](https://events.ucalgary.ca/live/events/534317-relationships-before-results-ethical-indigenous) | TBD / Online | Join us on Thursday, December 17th, as the AVA Webinar Series presents Relationships Before Results: Ethical Indigenous Engagement and Partnersh... |
+| **December 17** | [Wellbriety Peer Support Meeting](https://events.ucalgary.ca/recovery-community/event/524198-wellbriety-peer-support-meeting) | Writing Symbols Lodge, Eagle Boardroom | Wellbriety is a transformative recovery movement that integrates Native American cultural wisdom with contemporary sobriety practices, like the 12-... |
+| **December 17** | [Am I Ready for Promotion? Making Sense of the CAR Promotion Criteria (In-Person)](https://www.eventbrite.ca/e/2004957167861?aff=oddtdtcreator) | HMRB G43A | An in-person session for faculty in the Clinical, Adjunct, and Research streams (including fee-for-services, AMHSP - major clinical, ARP, and Ad... |
+| **December 17** | [Copyright Guidance for Instruction](https://workrooms.ucalgary.ca/event/4100359) | TBD / Online |  |
+| **December 17** | [Developmental Biology Seminar - Dr. Colin Crist](https://events.ucalgary.ca/bmb/event/532376-developmentalbiology-seminar-dr-colin-crist) | Theatre 3 |  |
+| **December 18** | [Demo - Fast Volumetric Imaging with Leica Viventis SCAPE (Swept Confocally Aligned Planar Excitation)](https://events.ucalgary.ca/event/530007-demo-fast-volumetric-imaging-with-leica-viventis-scap) | HMRB 104 | Fast Volumetric Imaging with Leica Viventis SCAPE (Swept Confocally Aligned Planar Excitation) demo |
+| **December 18** | [End of final exams](https://events.ucalgary.ca/registrar/event/515663-end-of-final-exams) | TBD / Online |  |
 
 ---
 
