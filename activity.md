@@ -3,7 +3,7 @@
 > **Tracking Scope:** Academic Year 2026-2027
 > **Faculty / Department:** Faculty of Science -- Department of Biological Sciences
 > **Target:** 1st-Year International & Domestic BSc Students
-> **Last Updated:** 2026-12-17 18:44:06
+> **Last Updated:** 2026-12-18 18:29:26
 > **Auto-Update Status:** Active daily background tracker
 
 ---
@@ -51,18 +51,18 @@ Dynamic listings refreshed from the University of Calgary event portal (events.u
 
 | Date | Event Title | Location | Summary & Link |
 | :--- | :--- | :--- | :--- |
-| **December 17** | [Demo - Fast Volumetric Imaging with Leica Viventis SCAPE (Swept Confocally Aligned Planar Excitation)](https://events.ucalgary.ca/event/530007-demo-fast-volumetric-imaging-with-leica-viventis-scap) | HMRB 104 | Fast Volumetric Imaging with Leica Viventis SCAPE (Swept Confocally Aligned Planar Excitation) demo |
-| **December 17** | [Ask a Neurodivergent Student Drop-in](https://events.ucalgary.ca/live/events/525383-ask-a-neurodivergent-student-drop-in) | SSC TFDL 355D | Created by students for students, designed to offer personalized, non-judgmental support tailored to your learning needs. Offers practical tips,... |
-| **December 17** | [Ask a Neurodivergent Student Drop-in](https://events.ucalgary.ca/live/events/525383-ask-a-neurodivergent-student-drop-in) | SSC TFDL 355D | Created by students for students, designed to offer personalized, non-judgmental support tailored to your learning needs. Offers practical tips,... |
-| **December 17** | [Hematology Rounds (Hybrid)](https://events.ucalgary.ca/cumming/medicine/event/531944-hematology-rounds-hybrid) | Rm. 214, Knowledge Exchange Centre, ACCC | “Resident Holiday Rounds”   Hematology Residents |
-| **December 17** | [Infectious Diseases Rounds](https://events.ucalgary.ca/cumming/medicine/event/534159-infectious-diseases-rounds) | Zoom Presentation | “Lower-Extremity Osteomyelitis: What We Know, What We Don’t, What’s Next”   Dr. Maison Leitch |
-| **December 17** | [Relationships Before Results: Ethical Indigenous Engagement and Partnerships in Health and Social Service Systems to Improve Health, Wellness and Equity](https://events.ucalgary.ca/live/events/534317-relationships-before-results-ethical-indigenous) | TBD / Online | Join us on Thursday, December 17th, as the AVA Webinar Series presents Relationships Before Results: Ethical Indigenous Engagement and Partnersh... |
-| **December 17** | [Wellbriety Peer Support Meeting](https://events.ucalgary.ca/recovery-community/event/524198-wellbriety-peer-support-meeting) | Writing Symbols Lodge, Eagle Boardroom | Wellbriety is a transformative recovery movement that integrates Native American cultural wisdom with contemporary sobriety practices, like the 12-... |
-| **December 17** | [Am I Ready for Promotion? Making Sense of the CAR Promotion Criteria (In-Person)](https://www.eventbrite.ca/e/2004957167861?aff=oddtdtcreator) | HMRB G43A | An in-person session for faculty in the Clinical, Adjunct, and Research streams (including fee-for-services, AMHSP - major clinical, ARP, and Ad... |
-| **December 17** | [Copyright Guidance for Instruction](https://workrooms.ucalgary.ca/event/4100359) | TBD / Online |  |
-| **December 17** | [Developmental Biology Seminar - Dr. Colin Crist](https://events.ucalgary.ca/bmb/event/532376-developmentalbiology-seminar-dr-colin-crist) | Theatre 3 |  |
 | **December 18** | [Demo - Fast Volumetric Imaging with Leica Viventis SCAPE (Swept Confocally Aligned Planar Excitation)](https://events.ucalgary.ca/event/530007-demo-fast-volumetric-imaging-with-leica-viventis-scap) | HMRB 104 | Fast Volumetric Imaging with Leica Viventis SCAPE (Swept Confocally Aligned Planar Excitation) demo |
 | **December 18** | [End of final exams](https://events.ucalgary.ca/registrar/event/515663-end-of-final-exams) | TBD / Online |  |
+| **December 18** | [Linguistics Colloquium Series: Anaphoric Bare Nouns and Demonstratives in Korean with Drs. Kyumin Kim and Dennis Storoshenko](https://events.ucalgary.ca/live/events/534374-linguistics-colloquium-series-anaphoric-bare-nouns) | CHE 212 |  |
+| **December 18** | [Jummah Prayers with the MSA](https://events.ucalgary.ca/faith-spirituality/event/523907-jummah-prayers-with-the-msa) | Vitruvian Space, DC 12 | Facilitated in partnership with the Muslim Students’ Association |
+| **December 18** | [Drop-in with Chris: Community Connections](https://events.ucalgary.ca/recovery-community/event/532941-drop-in-with-chris-community-connections) | Schulich Wellness Room ENA06 | Join Chris in the Schulich Wellness Hub ENA06 for causal conversation and connection.      Stop by to chat, take part in a fun activity and lear... |
+| **December 18** | [USpeak English Conversation Table](https://events.ucalgary.ca/international-student-services/event/532556-uspeak-english-conversation-table) | International Student Services (MSC 275) | Looking to practice your English conversation skills in a friendly and informal setting?   The USpeak English Conversation Table is the perfect ... |
+| **December 21** | [RIHSE Rounds](https://events.ucalgary.ca/live/events/524655-rihse-rounds-copy) | HSC G382 or via Zoom | Topic:&#160;“Building Validity Evidence for Performance-based and Work-based Assessments in HPE”      Presenter: Dr. Laureen Hall, DVM   MSc Stu... |
+| **December 21** | [Winter Solstice Celebration: Honouring Relationships, Gratitude and Reciprocity](https://events.ucalgary.ca/social-work/event/533738-winter-solstice-celebration-honouring) | Kiipitakyoyis, Grandmother’s Lodge, Faculty of Social Work, MT 330 | Please join Kiipitakyoyis, Grandmother’s Lodge, as we gather in community to celebrate the Winter Solstice on December 21, 2026.      All Facult... |
+| **December 21** | [Neurodiversity Support Advising drop-in](https://events.ucalgary.ca/live/events/525621-neurodiversity-support-advising-drop-in) | MacEwan Student Centre 450 | One-to-one info &amp; supports with a Neurodiversity Support Advisor (NSA). Ask questions, access neuro-affirming care, get connected to helpful... |
+| **December 21** | [BRAIN BREAKS - Board Games](https://events.ucalgary.ca/wellness-services/event/525321-brain-breaks-board-games) | Sensory-Friendly Lounge (MSC 450) | Feeling overwhelmed?   The Neurodiversity Support Office welcomes all UCalgary students to pause from the grind of university life and take a BR... |
+| **December 23** | [CANCELED: Rheumatology Rounds (Hybrid)](https://events.ucalgary.ca/cumming/medicine/event/532367-rheumatology-rounds-hybrid) | Theatre One, HSC, Foothills Campus | Rounds Cancelled   Happy holidays! |
+| **December 23** | [Neurodiversity Support Advising drop-in](https://events.ucalgary.ca/live/events/525622-neurodiversity-support-advising-drop-in) | MacEwan Student Centre 450 | One-to-one info &amp; supports with a Neurodiversity Support Advisor (NSA). Ask questions, access neuro-affirming care, get connected to helpful... |
 
 ---
 
