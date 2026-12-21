@@ -3,7 +3,7 @@
 > **Tracking Scope:** Academic Year 2026-2027
 > **Faculty / Department:** Faculty of Science -- Department of Biological Sciences
 > **Target:** 1st-Year International & Domestic BSc Students
-> **Last Updated:** 2026-12-20 18:01:14
+> **Last Updated:** 2026-12-21 21:53:00
 > **Auto-Update Status:** Active daily background tracker
 
 ---
@@ -51,10 +51,7 @@ Dynamic listings refreshed from the University of Calgary event portal (events.u
 
 | Date | Event Title | Location | Summary & Link |
 | :--- | :--- | :--- | :--- |
-| **December 21** | [RIHSE Rounds](https://events.ucalgary.ca/live/events/524655-rihse-rounds-copy) | HSC G382 or via Zoom | Topic:&#160;“Building Validity Evidence for Performance-based and Work-based Assessments in HPE”      Presenter: Dr. Laureen Hall, DVM   MSc Stu... |
-| **December 21** | [Winter Solstice Celebration: Honouring Relationships, Gratitude and Reciprocity](https://events.ucalgary.ca/live/events/533738-winter-solstice-celebration-honouring) | Kiipitakyoyis, Grandmother’s Lodge, Faculty of Social Work, MT 330 | Please join Kiipitakyoyis, Grandmother’s Lodge, as we gather in community to celebrate the Winter Solstice on December 21, 2026.      All Facult... |
 | **December 21** | [Neurodiversity Support Advising drop-in](https://events.ucalgary.ca/live/events/525621-neurodiversity-support-advising-drop-in) | MacEwan Student Centre 450 | One-to-one info &amp; supports with a Neurodiversity Support Advisor (NSA). Ask questions, access neuro-affirming care, get connected to helpful... |
-| **December 21** | [BRAIN BREAKS - Board Games](https://events.ucalgary.ca/wellness-services/event/525321-brain-breaks-board-games) | Sensory-Friendly Lounge (MSC 450) | Feeling overwhelmed?   The Neurodiversity Support Office welcomes all UCalgary students to pause from the grind of university life and take a BR... |
 | **December 23** | [CANCELED: Rheumatology Rounds (Hybrid)](https://events.ucalgary.ca/cumming/medicine/event/532367-rheumatology-rounds-hybrid) | Theatre One, HSC, Foothills Campus | Rounds Cancelled   Happy holidays! |
 | **December 23** | [Neurodiversity Support Advising drop-in](https://events.ucalgary.ca/live/events/525622-neurodiversity-support-advising-drop-in) | MacEwan Student Centre 450 | One-to-one info &amp; supports with a Neurodiversity Support Advisor (NSA). Ask questions, access neuro-affirming care, get connected to helpful... |
 | **December 24** | [CANCELED: Renal Rounds (Hybrid)](https://events.ucalgary.ca/cumming/medicine/event/533330-renal-rounds-hybrid) | Theatre One, Health Sciences Centre, Foothills Campus | Rounds Cancelled   Happy Holidays! |
@@ -63,6 +60,9 @@ Dynamic listings refreshed from the University of Calgary event portal (events.u
 | **December 25** | [Jummah Prayers with the MSA](https://events.ucalgary.ca/faith-spirituality/event/523908-jummah-prayers-with-the-msa) | Vitruvian Space, DC 12 | Facilitated in partnership with the Muslim Students’ Association |
 | **December 26** | [Holiday observance (University closure)](https://events.ucalgary.ca/registrar/event/515664-holiday-observance-university-closure) | TBD / Online |  |
 | **December 27** | [Holiday observance (University closure)](https://events.ucalgary.ca/registrar/event/515664-holiday-observance-university-closure) | TBD / Online |  |
+| **December 28** | [Holiday observance (University closure)](https://events.ucalgary.ca/registrar/event/515664-holiday-observance-university-closure) | TBD / Online |  |
+| **December 29** | [Holiday observance (University closure)](https://events.ucalgary.ca/registrar/event/515664-holiday-observance-university-closure) | TBD / Online |  |
+| **December 30** | [Holiday observance (University closure)](https://events.ucalgary.ca/registrar/event/515664-holiday-observance-university-closure) | TBD / Online |  |
 
 ---
 
