@@ -3,7 +3,7 @@
 > **Tracking Scope:** Academic Year 2026-2027
 > **Faculty / Department:** Faculty of Science -- Department of Biological Sciences
 > **Target:** 1st-Year International & Domestic BSc Students
-> **Last Updated:** 2026-12-22 20:04:40
+> **Last Updated:** 2026-12-23 19:44:03
 > **Auto-Update Status:** Active daily background tracker
 
 ---
@@ -13,6 +13,7 @@
 | Date | Category | Activity / Milestone | Details & Action |
 | :--- | :--- | :--- | :--- |
 | **2027-01-11** | Academic Milestone | **Winter 2027 Lectures Begin** | Start of Winter 2027 term (BIO 243 - Organismal Biology, CHEM 203, etc.). |
+| **2027-01-22** | Academic Milestone | **Winter 2027 Course Drop / Swap Deadline** | Last day to drop Winter classes without fee penalty. |
 
 ---
 
@@ -51,7 +52,6 @@ Dynamic listings refreshed from the University of Calgary event portal (events.u
 
 | Date | Event Title | Location | Summary & Link |
 | :--- | :--- | :--- | :--- |
-| **December 23** | [CANCELED: Rheumatology Rounds (Hybrid)](https://events.ucalgary.ca/cumming/medicine/event/532367-rheumatology-rounds-hybrid) | Theatre One, HSC, Foothills Campus | Rounds Cancelled   Happy holidays! |
 | **December 23** | [Neurodiversity Support Advising drop-in](https://events.ucalgary.ca/live/events/525622-neurodiversity-support-advising-drop-in) | MacEwan Student Centre 450 | One-to-one info &amp; supports with a Neurodiversity Support Advisor (NSA). Ask questions, access neuro-affirming care, get connected to helpful... |
 | **December 24** | [CANCELED: Renal Rounds (Hybrid)](https://events.ucalgary.ca/cumming/medicine/event/533330-renal-rounds-hybrid) | Theatre One, Health Sciences Centre, Foothills Campus | Rounds Cancelled   Happy Holidays! |
 | **December 24** | [CANCELED: Hematology Rounds (Hybrid)](https://events.ucalgary.ca/cumming/medicine/event/531942-hematology-rounds-hybrid) | Rm. 214, Knowledge Exchange Centre, ACCC | No Rounds |
@@ -63,6 +63,7 @@ Dynamic listings refreshed from the University of Calgary event portal (events.u
 | **December 29** | [Holiday observance (University closure)](https://events.ucalgary.ca/registrar/event/515664-holiday-observance-university-closure) | TBD / Online |  |
 | **December 30** | [Holiday observance (University closure)](https://events.ucalgary.ca/registrar/event/515664-holiday-observance-university-closure) | TBD / Online |  |
 | **December 30** | [CANCELED: Rheumatology Rounds (Hybrid)](https://events.ucalgary.ca/cumming/medicine/event/532368-rheumatology-rounds-hybrid) | Theatre One, HSC, Foothills Campus | Rounds Cancelled   Happy holidays! |
+| **December 31** | [Holiday observance (University closure)](https://events.ucalgary.ca/registrar/event/515664-holiday-observance-university-closure) | TBD / Online |  |
 
 ---
 
