@@ -3,7 +3,7 @@
 > **Tracking Scope:** Academic Year 2026-2027
 > **Faculty / Department:** Faculty of Science -- Department of Biological Sciences
 > **Target:** 1st-Year International & Domestic BSc Students
-> **Last Updated:** 2026-12-23 19:44:03
+> **Last Updated:** 2026-12-24 19:42:29
 > **Auto-Update Status:** Active daily background tracker
 
 ---
@@ -52,9 +52,6 @@ Dynamic listings refreshed from the University of Calgary event portal (events.u
 
 | Date | Event Title | Location | Summary & Link |
 | :--- | :--- | :--- | :--- |
-| **December 23** | [Neurodiversity Support Advising drop-in](https://events.ucalgary.ca/live/events/525622-neurodiversity-support-advising-drop-in) | MacEwan Student Centre 450 | One-to-one info &amp; supports with a Neurodiversity Support Advisor (NSA). Ask questions, access neuro-affirming care, get connected to helpful... |
-| **December 24** | [CANCELED: Renal Rounds (Hybrid)](https://events.ucalgary.ca/cumming/medicine/event/533330-renal-rounds-hybrid) | Theatre One, Health Sciences Centre, Foothills Campus | Rounds Cancelled   Happy Holidays! |
-| **December 24** | [CANCELED: Hematology Rounds (Hybrid)](https://events.ucalgary.ca/cumming/medicine/event/531942-hematology-rounds-hybrid) | Rm. 214, Knowledge Exchange Centre, ACCC | No Rounds |
 | **December 25** | [Holiday observance (University closure)](https://events.ucalgary.ca/registrar/event/515664-holiday-observance-university-closure) | TBD / Online |  |
 | **December 25** | [Jummah Prayers with the MSA](https://events.ucalgary.ca/faith-spirituality/event/523908-jummah-prayers-with-the-msa) | Vitruvian Space, DC 12 | Facilitated in partnership with the Muslim Students’ Association |
 | **December 26** | [Holiday observance (University closure)](https://events.ucalgary.ca/registrar/event/515664-holiday-observance-university-closure) | TBD / Online |  |
@@ -64,6 +61,9 @@ Dynamic listings refreshed from the University of Calgary event portal (events.u
 | **December 30** | [Holiday observance (University closure)](https://events.ucalgary.ca/registrar/event/515664-holiday-observance-university-closure) | TBD / Online |  |
 | **December 30** | [CANCELED: Rheumatology Rounds (Hybrid)](https://events.ucalgary.ca/cumming/medicine/event/532368-rheumatology-rounds-hybrid) | Theatre One, HSC, Foothills Campus | Rounds Cancelled   Happy holidays! |
 | **December 31** | [Holiday observance (University closure)](https://events.ucalgary.ca/registrar/event/515664-holiday-observance-university-closure) | TBD / Online |  |
+| **December 31** | [CANCELED: Renal Rounds (Hybrid)](https://events.ucalgary.ca/cumming/medicine/event/533331-renal-rounds-hybrid) | Theatre One, Health Sciences Centre, Foothills Campus | Rounds Cancelled   Happy Holidays! |
+| **December 31** | [CANCELED: Hematology Rounds (Hybrid)](https://events.ucalgary.ca/cumming/medicine/event/531943-hematology-rounds-hybrid) | Rm. 214, Knowledge Exchange Centre, ACCC | No Rounds |
+| **January 1<span class="lw_date_year">, 2027</span>** | [New Year’s Day (university closure)](https://events.ucalgary.ca/registrar/event/534993-new-years-day-university-closure) | TBD / Online |  |
 
 ---
 
