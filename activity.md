@@ -3,7 +3,7 @@
 > **Tracking Scope:** Academic Year 2026-2027
 > **Faculty / Department:** Faculty of Science -- Department of Biological Sciences
 > **Target:** 1st-Year International & Domestic BSc Students
-> **Last Updated:** 2026-12-24 19:42:29
+> **Last Updated:** 2026-12-25 19:29:18
 > **Auto-Update Status:** Active daily background tracker
 
 ---
