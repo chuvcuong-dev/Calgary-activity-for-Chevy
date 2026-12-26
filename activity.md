@@ -3,7 +3,7 @@
 > **Tracking Scope:** Academic Year 2026-2027
 > **Faculty / Department:** Faculty of Science -- Department of Biological Sciences
 > **Target:** 1st-Year International & Domestic BSc Students
-> **Last Updated:** 2026-12-25 19:29:18
+> **Last Updated:** 2026-12-26 18:30:28
 > **Auto-Update Status:** Active daily background tracker
 
 ---
@@ -52,8 +52,6 @@ Dynamic listings refreshed from the University of Calgary event portal (events.u
 
 | Date | Event Title | Location | Summary & Link |
 | :--- | :--- | :--- | :--- |
-| **December 25** | [Holiday observance (University closure)](https://events.ucalgary.ca/registrar/event/515664-holiday-observance-university-closure) | TBD / Online |  |
-| **December 25** | [Jummah Prayers with the MSA](https://events.ucalgary.ca/faith-spirituality/event/523908-jummah-prayers-with-the-msa) | Vitruvian Space, DC 12 | Facilitated in partnership with the Muslim Students’ Association |
 | **December 26** | [Holiday observance (University closure)](https://events.ucalgary.ca/registrar/event/515664-holiday-observance-university-closure) | TBD / Online |  |
 | **December 27** | [Holiday observance (University closure)](https://events.ucalgary.ca/registrar/event/515664-holiday-observance-university-closure) | TBD / Online |  |
 | **December 28** | [Holiday observance (University closure)](https://events.ucalgary.ca/registrar/event/515664-holiday-observance-university-closure) | TBD / Online |  |
@@ -64,6 +62,8 @@ Dynamic listings refreshed from the University of Calgary event portal (events.u
 | **December 31** | [CANCELED: Renal Rounds (Hybrid)](https://events.ucalgary.ca/cumming/medicine/event/533331-renal-rounds-hybrid) | Theatre One, Health Sciences Centre, Foothills Campus | Rounds Cancelled   Happy Holidays! |
 | **December 31** | [CANCELED: Hematology Rounds (Hybrid)](https://events.ucalgary.ca/cumming/medicine/event/531943-hematology-rounds-hybrid) | Rm. 214, Knowledge Exchange Centre, ACCC | No Rounds |
 | **January 1<span class="lw_date_year">, 2027</span>** | [New Year’s Day (university closure)](https://events.ucalgary.ca/registrar/event/534993-new-years-day-university-closure) | TBD / Online |  |
+| **January 1<span class="lw_date_year">, 2027</span>** | [Jummah Prayers with the MSA](https://events.ucalgary.ca/faith-spirituality/event/523909-jummah-prayers-with-the-msa) | Vitruvian Space, DC 12 | Facilitated in partnership with the Muslim Students’ Association |
+| **January 4<span class="lw_date_year">, 2027</span>** | [Block Week](https://events.ucalgary.ca/registrar/event/535788-block-week) | TBD / Online |  |
 
 ---
 
