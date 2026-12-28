@@ -3,7 +3,7 @@
 > **Tracking Scope:** Academic Year 2026-2027
 > **Faculty / Department:** Faculty of Science -- Department of Biological Sciences
 > **Target:** 1st-Year International & Domestic BSc Students
-> **Last Updated:** 2026-12-27 18:37:42
+> **Last Updated:** 2026-12-28 23:33:42
 > **Auto-Update Status:** Active daily background tracker
 
 ---
@@ -52,7 +52,6 @@ Dynamic listings refreshed from the University of Calgary event portal (events.u
 
 | Date | Event Title | Location | Summary & Link |
 | :--- | :--- | :--- | :--- |
-| **December 27** | [Holiday observance (University closure)](https://events.ucalgary.ca/registrar/event/515664-holiday-observance-university-closure) | TBD / Online |  |
 | **December 28** | [Holiday observance (University closure)](https://events.ucalgary.ca/registrar/event/515664-holiday-observance-university-closure) | TBD / Online |  |
 | **December 29** | [Holiday observance (University closure)](https://events.ucalgary.ca/registrar/event/515664-holiday-observance-university-closure) | TBD / Online |  |
 | **December 30** | [Holiday observance (University closure)](https://events.ucalgary.ca/registrar/event/515664-holiday-observance-university-closure) | TBD / Online |  |
@@ -64,6 +63,7 @@ Dynamic listings refreshed from the University of Calgary event portal (events.u
 | **January 1<span class="lw_date_year">, 2027</span>** | [Jummah Prayers with the MSA](https://events.ucalgary.ca/faith-spirituality/event/523909-jummah-prayers-with-the-msa) | Vitruvian Space, DC 12 | Facilitated in partnership with the Muslim Students’ Association |
 | **January 4<span class="lw_date_year">, 2027</span>** | [Block Week](https://events.ucalgary.ca/registrar/event/535788-block-week) | TBD / Online |  |
 | **January 4<span class="lw_date_year">, 2027</span>** | [Last day to drop a Block Week course](https://events.ucalgary.ca/registrar/event/535789-last-day-to-drop-a-block-week-course) | TBD / Online |  |
+| **January 4<span class="lw_date_year">, 2027</span>** | [Clearing the Haze Peer Support Meeting](https://events.ucalgary.ca/recovery-community/event/534398-clearing-the-haze-peer-support-meeting) | Schulich School of Engineering, Wellness Room (ENA 06) | Clearing the Haze is a peer-led discussion space focused on exploring relationships with cannabis, nicotine, and vaping. Open to students, staff... |
 
 ---
 
