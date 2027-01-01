@@ -3,7 +3,7 @@
 > **Tracking Scope:** Academic Year 2026-2027
 > **Faculty / Department:** Faculty of Science -- Department of Biological Sciences
 > **Target:** 1st-Year International & Domestic BSc Students
-> **Last Updated:** 2026-12-31 20:43:43
+> **Last Updated:** 2027-01-01 21:03:59
 > **Auto-Update Status:** Active daily background tracker
 
 ---
@@ -52,18 +52,18 @@ Dynamic listings refreshed from the University of Calgary event portal (events.u
 
 | Date | Event Title | Location | Summary & Link |
 | :--- | :--- | :--- | :--- |
-| **December 31** | [Holiday observance (University closure)](https://events.ucalgary.ca/registrar/event/515664-holiday-observance-university-closure) | TBD / Online |  |
-| **January 1<span class="lw_date_year">, 2027</span>** | [New Year’s Day (university closure)](https://events.ucalgary.ca/registrar/event/534993-new-years-day-university-closure) | TBD / Online |  |
-| **January 1<span class="lw_date_year">, 2027</span>** | [Jummah Prayers with the MSA](https://events.ucalgary.ca/faith-spirituality/event/523909-jummah-prayers-with-the-msa) | Vitruvian Space, DC 12 | Facilitated in partnership with the Muslim Students’ Association |
-| **January 4<span class="lw_date_year">, 2027</span>** | [Block Week](https://events.ucalgary.ca/registrar/event/535788-block-week) | TBD / Online |  |
-| **January 4<span class="lw_date_year">, 2027</span>** | [Last day to drop a Block Week course](https://events.ucalgary.ca/registrar/event/535789-last-day-to-drop-a-block-week-course) | TBD / Online |  |
-| **January 4<span class="lw_date_year">, 2027</span>** | [Clearing the Haze Peer Support Meeting](https://events.ucalgary.ca/recovery-community/event/534398-clearing-the-haze-peer-support-meeting) | Schulich School of Engineering, Wellness Room (ENA 06) | Clearing the Haze is a peer-led discussion space focused on exploring relationships with cannabis, nicotine, and vaping. Open to students, staff... |
-| **January 4<span class="lw_date_year">, 2027</span>** | [[ONLINE] Data Visualization Basics](https://workrooms.ucalgary.ca/event/4099682) | TFDL |  |
-| **January 4<span class="lw_date_year">, 2027</span>** | [D2L Essentials](https://events.ucalgary.ca/taylor-institute/event/533721-d2l-essentials) | TBD / Online | Learn how to effectively use D2L (Brightspace), our university’s learning management system. |
-| **January 4<span class="lw_date_year">, 2027</span>** | [Virtual Reality Demonstration](https://workrooms.ucalgary.ca/event/4101190) | VR Studio (340F), TFDL |  |
-| **January 4<span class="lw_date_year">, 2027</span>** | [Networking Essentials](https://events.ucalgary.ca/career-personal-development/event/534244-networking-essentials) | Online | Learn how to build meaningful professional connections, confidently introduce yourself, and discover networking opportunities with peers, alumni... |
-| **January 4<span class="lw_date_year">, 2027</span>** | [[ONLINE] Introduction to Research Data Management](https://workrooms.ucalgary.ca/event/4090970) | TBD / Online |  |
-| **January 4<span class="lw_date_year">, 2027</span>** | [[ONLINE] Introduction to R syntax: part 1: operators, expressions, variables, built-in functions, arguments, data types, vectors](https://workrooms.ucalgary.ca/event/4091094) | TBD / Online |  |
+| **January 1** | [New Year’s Day (university closure)](https://events.ucalgary.ca/registrar/event/534993-new-years-day-university-closure) | TBD / Online |  |
+| **January 4** | [Block Week](https://events.ucalgary.ca/registrar/event/535788-block-week) | TBD / Online |  |
+| **January 4** | [Last day to drop a Block Week course](https://events.ucalgary.ca/registrar/event/535789-last-day-to-drop-a-block-week-course) | TBD / Online |  |
+| **January 4** | [Clearing the Haze Peer Support Meeting](https://events.ucalgary.ca/recovery-community/event/534398-clearing-the-haze-peer-support-meeting) | Schulich School of Engineering, Wellness Room (ENA 06) | Clearing the Haze is a peer-led discussion space focused on exploring relationships with cannabis, nicotine, and vaping. Open to students, staff... |
+| **January 4** | [[ONLINE] Data Visualization Basics](https://workrooms.ucalgary.ca/event/4099682) | TFDL |  |
+| **January 4** | [D2L Essentials](https://events.ucalgary.ca/taylor-institute/event/533721-d2l-essentials) | TBD / Online | Learn how to effectively use D2L (Brightspace), our university’s learning management system. |
+| **January 4** | [Virtual Reality Demonstration](https://workrooms.ucalgary.ca/event/4101190) | VR Studio (340F), TFDL |  |
+| **January 4** | [Networking Essentials](https://events.ucalgary.ca/career-personal-development/event/534244-networking-essentials) | Online | Learn how to build meaningful professional connections, confidently introduce yourself, and discover networking opportunities with peers, alumni... |
+| **January 4** | [[ONLINE] Introduction to Research Data Management](https://workrooms.ucalgary.ca/event/4090970) | TBD / Online |  |
+| **January 4** | [[ONLINE] Introduction to R syntax: part 1: operators, expressions, variables, built-in functions, arguments, data types, vectors](https://workrooms.ucalgary.ca/event/4091094) | TBD / Online |  |
+| **January 4** | [Wellbriety Peer Support Meeting](https://events.ucalgary.ca/recovery-community/event/534296-wellbriety-peer-support-meeting) | Unit 5, 3500 24 Ave NW, Calgary, AB | Wellbriety is a transformative recovery movement that integrates Native American cultural wisdom with contemporary sobriety practices, like the ... |
+| **January 5** | [Block Week](https://events.ucalgary.ca/registrar/event/535788-block-week) | TBD / Online |  |
 
 ---
 
